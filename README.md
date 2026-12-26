@@ -35,3 +35,4 @@ Copy `.env.example` to `.env` and set `VITE_API_URL` to your Core PHP PeopleFlow
 - **Department Manager**: `manager@peopleflow.local`
 - **Payroll Manager**: `payroll@peopleflow.local`
 - **Employee**: `employee@peopleflow.local`
+# HRMS
