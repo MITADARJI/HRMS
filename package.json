@@ -1,0 +1,22 @@
+{
+  "name": "peopleflow-hrms-react",
+  "private": true,
+  "version": "2.0.0",
+  "description": "PeopleFlow HRMS — Complete Enterprise React + JavaScript Edition (100% parity with Core PHP PeopleFlow HRMS + REST API v1 bridge)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.6",
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.0"
+  }
+}
