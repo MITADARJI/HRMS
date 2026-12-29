@@ -24,6 +24,9 @@ Open `http://localhost:5173`.
 npm run build
 npm run preview
 ```
+🚀 Live Demo
+
+https://react-hrms-five.vercel.app/
 
 ## Optional PHP REST API Bridge
 Copy `.env.example` to `.env` and set `VITE_API_URL` to your Core PHP PeopleFlow backend URL to connect to live MySQL endpoints via `src/api/client.js`.
